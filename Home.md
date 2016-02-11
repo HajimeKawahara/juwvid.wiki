@@ -2,6 +2,8 @@
 
 [![Licence](http://img.shields.io/badge/license-GPLv2-blue.svg?style=flat)](http://www.gnu.org/licenses/gpl-2.0.html)
 
+![](https://github.com/HajimeKawahara/juwvid/blob/master/figure/polywv1.png)
+
 Julia codes for time-frequency analysis. I started to import the Wigner distribution, the pseudo Wigner distribution, and the short-time Fourier transform from MATLAB GPL programs, tftb-0.2 and have modified them. Regarding tftb, visit http://tftb.nongnu.org/. The modification includes the non-uniform FFT, the adaptive algorithm by Stankovic, Dakovic, Thayaparan 2013, the S-method, the L-Wigner distribution, and the polynomial Wigner-Ville distribution.
 
 #### References 
@@ -43,8 +45,8 @@ to generate a shared library file, libnufft.so. Change the path of ccall in jnuf
 - Pseudo Wigner-Ville distribution (w/ NUFFT and Adaptive Algorithm)
 - Short-time Fourier Transform (w/ NUFFT)
 - S-method (w/ NUFFT)
-- L-Wigner distribution
-- polynomial Wigner-Ville distribution
+- L-Wigner distribution  (w/ NUFFT)
+- polynomial Wigner-Ville distribution  (w/ NUFFT)
 
 #### Examples
 See ipython notebooks
