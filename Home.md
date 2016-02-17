@@ -2,10 +2,9 @@
 
 [![Licence](http://img.shields.io/badge/license-GPLv2-blue.svg?style=flat)](http://www.gnu.org/licenses/gpl-2.0.html)
 
-<img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/polydata.png" Titie="explanation" Width=250px>
-<img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/polywv1.png" Titie="explanation" Width=250px>
-<img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/a1.png" Titie="explanation" Width=250px>
-<img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/atfr.png" Titie="explanation" Width=250px>
+<img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/polywv1.png" Titie="explanation" Width=200px>
+<img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/atfr.png" Titie="explanation" Width=200px>
+<img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/ligopwv.png" Titie="explanation" Width=400px>
 
 Julia codes for time-frequency analysis. I started to import the Wigner distribution, the pseudo Wigner distribution, and the short-time Fourier transform from MATLAB GPL programs, tftb-0.2 and have modified them. Regarding tftb, visit http://tftb.nongnu.org/. The modification includes the non-uniform FFT, the adaptive algorithm by Stankovic, Dakovic, Thayaparan 2013, the S-method, the L-Wigner distribution, and the polynomial Wigner-Ville distribution.
 
@@ -26,7 +25,8 @@ Julia codes for time-frequency analysis. I started to import the Wigner distribu
 #### Julia Packages 
 
 - DSP
-- Jupyter, Winston, Color, PyPlot (these are just for tutorials)
+- PyPlot
+- Jupyter, Winston, Color (these are just for tutorials)
 
 To install, use Pkg.add in the julia console, such as
 
@@ -57,9 +57,11 @@ See ipython notebooks in the ipynb directory.
 - S-Method with NuFFT.ipynb
 - L-Wigner Distribution and Polynomial Wigner Ville Distribution.ipynb
 - Polynomial Wigner Ville distribution with NuFFT.ipynb
+- Application to LIGO data.ipynb [PDF](https://github.com/HajimeKawahara/juwvid/blob/master/documents/Application\ to\ LIGO\ data.pdf)
 
 #### References 
 - Cohen, L. 1995, Time-Frequency Analysis (PTR-PH)
 - Stankovic, L., Dakovi ́c, M., & Thayaparan, T. 2013, Time-frequency signal analysis with applications (Artech House)
 - Boashash, B. 2015, Time-Frequency Signal Analysis and Processing, 2nd Edition A Comprehensive Reference (Elsevier)
+
 
