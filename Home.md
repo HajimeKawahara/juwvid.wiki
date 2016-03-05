@@ -2,7 +2,7 @@
 
 [![Licence](http://img.shields.io/badge/license-GPLv2-blue.svg?style=flat)](http://www.gnu.org/licenses/gpl-2.0.html)
 
-<img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/polywv1.png" Titie="explanation" Width=200px>
+<img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/polywv.png" Titie="explanation" Width=200px>
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/atfr.png" Titie="explanation" Width=200px>
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/ligopwv.png" Titie="explanation" Width=400px>
 
@@ -26,13 +26,23 @@ Julia codes for time-frequency analysis. I started to import the Wigner distribu
 
 - DSP
 - PyPlot
-- Jupyter, Winston, Color (these are just for tutorials)
+- Distributions, IJulia (just for tutorials)
 
 To install, use Pkg.add in the julia console, such as
 
 ```
 Pkg.add("DSP")
 ```
+
+Set JULIA_LOAD_PATH as 
+```
+setenv JULIA_LOAD_PATH /Users/kawahara/juwvid
+```
+for csh/tcsh or 
+```
+export JULIA_LOAD_PATH=/Users/kawahara/juwvid
+```
+for bash. 
 
 #### Julia Bindings of non-uniform FFT (NUFFT)
 
@@ -63,5 +73,4 @@ See ipython notebooks in the ipynb directory.
 - Cohen, L. 1995, Time-Frequency Analysis (PTR-PH)
 - Stankovic, L., Dakovi ́c, M., & Thayaparan, T. 2013, Time-frequency signal analysis with applications (Artech House)
 - Boashash, B. 2015, Time-Frequency Signal Analysis and Processing, 2nd Edition A Comprehensive Reference (Elsevier)
-
 
