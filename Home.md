@@ -1,4 +1,3 @@
-# juwvid
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/juwvid.png" Titie="explanation" Width=300px>
 
 [![Licence](http://img.shields.io/badge/license-GPLv2-blue.svg?style=flat)](http://www.gnu.org/licenses/gpl-2.0.html)
