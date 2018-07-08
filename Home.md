@@ -2,9 +2,12 @@
 
 [![Licence](http://img.shields.io/badge/license-GPLv2-blue.svg?style=flat)](http://www.gnu.org/licenses/gpl-2.0.html)
 
-
+# Hi Sampling Rate TFD with Non-Uniform FFT
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/nufft.png" Titie="explanation" Width=800px>
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/smnufft.png" Titie="explanation" Width=400px>
+
+FFT/NuFFT
+
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/polywv.png" Titie="explanation" Width=400px>
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/atfr.png" Titie="explanation" Width=400px>
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/input.png" Titie="explanation" Width=800px>
