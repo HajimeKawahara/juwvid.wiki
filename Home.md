@@ -2,14 +2,14 @@
 
 [![Licence](http://img.shields.io/badge/license-GPLv2-blue.svg?style=flat)](http://www.gnu.org/licenses/gpl-2.0.html)
 
-## High-Sampling Rate TFD with Non-Uniform FFT
+## High-Sampling Rate TFD with the Non-Uniform FFT
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/nufft.png" Titie="explanation" Width=800px>
 FFT(left), NuFFT(right)
 
-## S-method for a Multimodal Signal with Non-Uniform FFT
+## S-method for a Multimodal Signal with the Non-Uniform FFT
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/smnufft.png" Titie="explanation" Width=400px>
 
-## TFD for Stokes parameters
+## TFD for the Stokes parameters
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/input.png" Titie="explanation" Width=800px>
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/SSD.png" Titie="explanation" Width=800px>
 
