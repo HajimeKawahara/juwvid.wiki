@@ -4,9 +4,12 @@
 
 # Hi Sampling Rate TFD with Non-Uniform FFT
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/nufft.png" Titie="explanation" Width=800px>
+FFT(left), NuFFT(right)
+
+# S-method for a multimodal signal
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/smnufft.png" Titie="explanation" Width=400px>
 
-FFT/NuFFT
+
 
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/polywv.png" Titie="explanation" Width=400px>
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/atfr.png" Titie="explanation" Width=400px>
