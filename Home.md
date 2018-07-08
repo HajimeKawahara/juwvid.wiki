@@ -6,7 +6,7 @@
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/nufft.png" Titie="explanation" Width=800px>
 FFT(left), NuFFT(right)
 
-## S-method for a multimodal signal
+## S-method for a Multimodal Signal with Non-Uniform FFT
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/smnufft.png" Titie="explanation" Width=400px>
 
 ## TFD for Stokes parameters
