@@ -13,7 +13,8 @@ FFT(left), NuFFT(right)
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/input.png" Titie="explanation" Width=800px>
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/SSD.png" Titie="explanation" Width=800px>
 
-## Adaptive Method
+## Adaptive Algorithm by Stankovic, Dakovic, Thayaparan 2013
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/atfr.png" Titie="explanation" Width=400px>
 
+## Just for Fun
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/ligopwv.png" Titie="explanation" Width=800px>
