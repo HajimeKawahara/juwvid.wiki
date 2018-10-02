@@ -16,10 +16,18 @@ FFT(left), NuFFT(right)
 ## Adaptive Algorithm by Stankovic, Dakovic, Thayaparan 2013
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/atfr.png" Titie="explanation" Width=400px>
 
-## Gravitational Wave from a core-collapse supernova (simulation, of course): Spectrogram vs S-method
-<img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/spectrogram_small.png" Titie="explanation" Width=400px><img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/sm.png" Titie="explanation" Width=400px>
+## Gravitational Wave from a core-collapse supernova (simulation, of course)
 
+See [this paper](https://arxiv.org/abs/1810.00334).
 
+### Spectrogram
+<img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/spectrogram_small.png" Titie="explanation" Width=400px>
+
+### S-method
+<img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/sm.png" Titie="explanation" Width=400px>
+
+### Polarization
+<img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/stokesSFHx_8.png" Titie="explanation" Width=800px>
 
 ## Just for Fun
 <img src="https://github.com/HajimeKawahara/juwvid/blob/master/figure/ligopwv.png" Titie="explanation" Width=800px>
